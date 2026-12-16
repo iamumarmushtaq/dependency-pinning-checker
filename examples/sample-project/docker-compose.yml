@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+  db:
+    image: postgres:16
+  cache:
+    image: redis:latest
+  proxy:
+    image: nginx:1.27-alpine@sha256:5be1ecc7935f1dd85635d4feedaf660594030253cc97c9e9ca3819ffeac36b65

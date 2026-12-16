@@ -1,0 +1,7 @@
+# generated with pip-compile --generate-hashes
+pluggy==1.5.0 \
+    --hash=sha256:ff3c5a5996657c20eef09830727ac6e369136abbe0130a21820341afe3342e07
+pytest==8.2.0 \
+    --hash=sha256:2b01214d32c382dbc73bf6b493bedb7926324af27bad3ee888f66774b9b114c8
+ruff==0.4.4 \
+    --hash=sha256:acadbba99747a5451261c15ae4f389a22e9273135dc696de72c8ceae660cf2b0

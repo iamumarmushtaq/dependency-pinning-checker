@@ -1,0 +1,16 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d5491e7e7124a22dd73fa746ba129c59f9dc6d5d # v4.1.7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: ./.github/actions/lint
+      - uses: docker://alpine:3.20
+        with:
+          args: echo hello

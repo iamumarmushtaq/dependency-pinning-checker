@@ -1,0 +1,6 @@
+source "https://rubygems.org"
+
+gem "rails", "~> 7.1"
+gem "pg"
+gem "sidekiq", "7.2.4"
+gem "internal_billing", git: "https://github.com/example/internal_billing.git", branch: "main"
